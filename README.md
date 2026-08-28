@@ -1,6 +1,6 @@
 # Does Sensitivity to Pragmatic Norms Emerge with More Parameters, More Data, or More Conversations?
 
-This model has been trained as part of our research paper, **Does Sensitivity to Pragmatic Norms Emerge with More Parameters, More Data, or More Conversations?** accepted for EMNLP Main 2026. 
+This is the github for the relevant scripts and data for our paper was accepted for EMNLP Main 2026. 
 For details on the model architecture, training procedure, data preprocessing, and evaluation, please see our paper (link to be added soon).
 
 **Authors: Raha Askri, Judith Sieker, Valerio Basile, Sina Zarriess**
