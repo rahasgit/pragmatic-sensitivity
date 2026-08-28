@@ -16,7 +16,7 @@ Attention: The codes assume that you have already downloaded the corresponding c
 For more information regarding the sources and how to access them, please visit the datacards of each corresponding model on [this](https://huggingface.co/collections/rahaaskari/conversational-and-non-conversational-pythia-models) Huggingface Collection.
 
 # Evaluation
-The pragmatic evaluation done in the paper is based on our previous work (Askari et al.,2025) on BabyLMs. The evaluation dataset can be found on [this Huggingface](https://huggingface.co/datasets/rahaaskari/gricean_baby) while the script for evaluation is [here](https://github.com/rahasgit/gricean-evaluation). 
+The pragmatic evaluation done in the paper is based on our previous work (Askari et al., 2025) on BabyLMs. The evaluation dataset can be found on [Huggingface](https://huggingface.co/datasets/rahaaskari/gricean_baby) while the script for evaluation is [here](https://github.com/rahasgit/gricean-evaluation). 
 
 # References
 Askari, R., Zarrieß, S., Alacam, Ö., & Sieker, J. (2025, November). Are BabyLMs deaf to Gricean maxims? a pragmatic evaluation of sample-efficient language models. In Proceedings of the first babyLM workshop (pp. 52-65).
