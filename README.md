@@ -3,7 +3,7 @@
 This is the github for the relevant scripts and data for our paper was accepted for EMNLP Main 2026. 
 For details on the model architecture, training procedure, data preprocessing, and evaluation, please see our paper (link to be added soon).
 
-**Authors: Raha Askri, Judith Sieker, Valerio Basile, Sina Zarriess**
+**Authors: Raha Askari, Judith Sieker, Valerio Basile, Sina Zarriess**
 
 ## Model
 For this paper, we ran 3 evaluation experiments. In the third experiment, we trained 160M parameter pythia  models (Biderman et al., 2023) from scratch on 12.5M tokens (circa 10M words) to see whether training on conversational or non-conversational data makes a difference on the pragmatic competence of a model.
