@@ -1,1 +1,21 @@
-# models
+# Paper
+
+This model has been trained as part of our research paper, **Does Sensitivity to Pragmatic Norms Emerge with More Parameters, More Data, or More Conversations?** accepted for EMNLP Main 2026. 
+For details on the model architecture, training procedure, data preprocessing, and evaluation, please see our paper (link to be added soon).
+
+**Authors: Raha Askri, Judith Sieker, Valerio Basile, Sina Zarriess**
+
+# Model
+For this paper, we trained 160M parameter pythia  models (Biderman et al., 2023) from scratch on 12.5M tokens (circa 10M words) to see whether training on conversational or non-conversational data makes a difference on the pragmatic competence of a model.
+The training shared here code was taken from HuggingFace’s causal language modeling pipeline (Wolf et al., 2020).
+Training was done for 2 epochs, with a maximum sequence length of 2048 tokens, a learning rate of 1e-4, and an effective batch size of 4. 
+
+# Training Data
+As we made use of existing corpora, we do not plan to redistribute the data. However, we share our scripts for extracting and filtering the corpora for reproducibility purposes. 
+Attention: The codes assume that you have already downloaded the corresponding corpora locally. 
+For more information regarding the sources and how to access them, please visit the datacards of each corresponding model on [this](https://huggingface.co/collections/rahaaskari/conversational-and-non-conversational-pythia-models) Huggingface Collection.
+
+# References
+Biderman, S., Schoelkopf, H., Anthony, Q. G., Bradley, H., O’Brien, K., Hallahan, E., ... & Van Der Wal, O. (2023, July). Pythia: A suite for analyzing large language models across training and scaling. In International conference on machine learning (pp. 2397-2430). PMLR.
+
+Wolf, T., Debut, L., Sanh, V., Chaumond, J., Delangue, C., Moi, A., Cistac, P., Rault, T., Louf, R., Funtowicz, M., Davison, J., Shleifer, S., von Platen, P., Ma, C., Jernite, Y., Plu, J., Xu, C., Le Scao, T., Gugger, S., Drame, M., Lhoest, Q., & Rush, A. (2020). Transformers: State-of-the-art natural language processing. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations (pp. 38–45). Association for Computational Linguistics. https://doi.org/10.18653/v1/2020.emnlp-demos.6
