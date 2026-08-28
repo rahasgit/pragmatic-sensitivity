@@ -15,7 +15,12 @@ As we made use of existing corpora, we do not plan to redistribute the data. How
 Attention: The codes assume that you have already downloaded the corresponding corpora locally. 
 For more information regarding the sources and how to access them, please visit the datacards of each corresponding model on [this](https://huggingface.co/collections/rahaaskari/conversational-and-non-conversational-pythia-models) Huggingface Collection.
 
+# Evaluation
+The pragmatic evaluation done in the paper is based on our previous work (Askari et al.,2025) on BabyLMs. The evaluation dataset can be found on [this Huggingface](https://huggingface.co/datasets/rahaaskari/gricean_baby) while the script for evaluation is [here](https://github.com/rahasgit/gricean-evaluation). 
+
 # References
+Askari, R., Zarrieß, S., Alacam, Ö., & Sieker, J. (2025, November). Are BabyLMs deaf to Gricean maxims? a pragmatic evaluation of sample-efficient language models. In Proceedings of the first babyLM workshop (pp. 52-65).
+
 Biderman, S., Schoelkopf, H., Anthony, Q. G., Bradley, H., O’Brien, K., Hallahan, E., ... & Van Der Wal, O. (2023, July). Pythia: A suite for analyzing large language models across training and scaling. In International conference on machine learning (pp. 2397-2430). PMLR.
 
 Wolf, T., Debut, L., Sanh, V., Chaumond, J., Delangue, C., Moi, A., Cistac, P., Rault, T., Louf, R., Funtowicz, M., Davison, J., Shleifer, S., von Platen, P., Ma, C., Jernite, Y., Plu, J., Xu, C., Le Scao, T., Gugger, S., Drame, M., Lhoest, Q., & Rush, A. (2020). Transformers: State-of-the-art natural language processing. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations (pp. 38–45). Association for Computational Linguistics. https://doi.org/10.18653/v1/2020.emnlp-demos.6
