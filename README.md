@@ -1,3 +1,6 @@
+### Does Sensitivity to Pragmatic Norms Emerge with More Parameters, More Data, or More Conversations?
+This is the github for the relevant scripts and data for our paper was accepted for EMNLP Main 2026. For details on the model architecture, training procedure, data preprocessing, and evaluation, please see our paper (link to be added soon).
+
 ## Model
 For this paper, we ran 3 evaluation experiments. In the third experiment, we trained 160M parameter pythia  models (Biderman et al., 2023) from scratch on 12.5M tokens (circa 10M words) to see whether training on conversational or non-conversational data makes a difference on the pragmatic competence of a model.
 The training shared here code was taken from HuggingFace’s causal language modeling pipeline (Wolf et al., 2020).
@@ -9,7 +12,7 @@ Attention: The codes assume that you have already downloaded the corresponding c
 For information on access conditions and licensing, please refer to the respective corpus providers and sources.
 
 ## Evaluation
-The pragmatic evaluation done in the paper is based on the work of Askari et al. (2025), whose evaluation dataset can be found on [Huggingface](https://huggingface.co/datasets/rahaaskari/gricean_baby). Each item contains a question and two answers, where one answer violates a conversational rule. The probability score that the model assigns to each of these answers (conditioned on the question) is compared against each other. If the model assigns a higher probability for the pragmatically fitting answer, its accuracy score increases.
+The pragmatic evaluation done in the paper is based on our previous work (Askari et al., 2025), and the evaluation dataset can be found on [Huggingface](https://huggingface.co/datasets/rahaaskari/gricean_baby). Each item contains a question and two answers, where one answer violates a conversational rule. The probability score that the model assigns to each of these answers (conditioned on the question) is compared against each other. If the model assigns a higher probability for the pragmatically fitting answer, its accuracy score increases.
 
 ## Results
 We share the results of three experiments for anyone interested in further analysis. The "results_pretrained" file is from evaluation of 6 pretrained pythia models with the same training data but varying sizes; "results_checkpoints_[parameter size]" files are from evaluation of 18 checkpoints of the previous pretrained models; "results_trained_from_scratch" shows the scores of the models that shared the same architecture and size but were trained on different data types. 
@@ -20,4 +23,3 @@ Askari, R., Zarrieß, S., Alacam, Ö., & Sieker, J. (2025, November). Are BabyLM
 Biderman, S., Schoelkopf, H., Anthony, Q. G., Bradley, H., O’Brien, K., Hallahan, E., ... & Van Der Wal, O. (2023, July). Pythia: A suite for analyzing large language models across training and scaling. In International conference on machine learning (pp. 2397-2430). PMLR.
 
 Wolf, T., Debut, L., Sanh, V., Chaumond, J., Delangue, C., Moi, A., Cistac, P., Rault, T., Louf, R., Funtowicz, M., Davison, J., Shleifer, S., von Platen, P., Ma, C., Jernite, Y., Plu, J., Xu, C., Le Scao, T., Gugger, S., Drame, M., Lhoest, Q., & Rush, A. (2020). Transformers: State-of-the-art natural language processing. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations (pp. 38–45). Association for Computational Linguistics. https://doi.org/10.18653/v1/2020.emnlp-demos.6
-
