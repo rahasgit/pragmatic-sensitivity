@@ -1,4 +1,4 @@
-### Does Sensitivity to Pragmatic Norms Emerge with More Parameters, More Data, or More Conversations?
+# Does Sensitivity to Pragmatic Norms Emerge with More Parameters, More Data, or More Conversations?
 This is the github for the relevant scripts and data for our paper was accepted for EMNLP Main 2026. For details on the model architecture, training procedure, data preprocessing, and evaluation, please see our paper (link to be added soon).
 
 ## Model
