@@ -1,7 +1,8 @@
 ## Model
 For this paper, we ran 3 evaluation experiments. In the third experiment, we trained 160M parameter pythia  models (Biderman et al., 2023) from scratch on 12.5M tokens (circa 10M words) to see whether training on conversational or non-conversational data makes a difference on the pragmatic competence of a model.
 The training shared here code was taken from HuggingFace’s causal language modeling pipeline (Wolf et al., 2020).
-Training was done for 2 epochs, with a maximum sequence length of 2048 tokens, a learning rate of 1e-4, and an effective batch size of 4. 
+Training was done for 2 epochs, with a maximum sequence length of 2048 tokens, a learning rate of 1e-4, and an effective batch size of 4. Models are available in this anonymous [Huggingface Collection](https://huggingface.co/collections/anonymous-sub1/models). 
+
 ## Training Data
 As we made use of existing corpora, **we do not redistribute the data**. However, we share our scripts for extracting and filtering the corpora for reproducibility purposes (files named "train_data_[type]"). 
 Attention: The codes assume that you have already downloaded the corresponding corpora locally. 
